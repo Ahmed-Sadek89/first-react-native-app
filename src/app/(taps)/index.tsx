@@ -1,34 +1,43 @@
 import "@/global.css";
-import { Link } from "expo-router";
-import { Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from 'react-native';
+import Logo from "./../../../assets/imgs/logo_light.png";
+
 
 export default function HomeScreen() {
   return (
-    <View className="flex-1 items-center justify-center bg-orange-100">
-      <Text className="text-xl font-bold text-green-500 text-center text-nowrap">
-        Welcome to our app
-      </Text>
-      <View className="flex flex-row gap-x-6 mt-6 items-center justify-center">
-        <Link
-          href={"/(auth)/sign-in"}
-          className="text-xl font-bold text-white px-3 py-1 rounded-xl bg-green-300 text-center"
-        >
-          Signin
-        </Link>
-        <Link
-          href={"/(auth)/sign-up"}
-          className="text-xl font-bold text-white px-3 py-1 rounded-xl bg-green-300 text-center"
-        >
-          Signup
-        </Link>
-        <Link
-          href={"/(taps)/subscription/index"}
-          className="text-xl font-bold text-white px-3 py-1 rounded-xl bg-green-600 text-center"
-        >
-          subscription
-        </Link>
+    <View style={styles.container}>
+      <Image
+        source={Logo}
+        style={styles.image}
+      />
+      <View style={styles.textContent}>
+        <Text style={styles.textTitle}>The number 1</Text>
+        <Text style={styles.textSubTitle}>Reading list app</Text>
       </View>
     </View>
-
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    rowGap: 15
+  },
+  image: {
+    borderRadius: 20,
+    boxShadow: "5px 5px 5px #ddd"
+  },
+  textContent: {
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  textTitle: {
+    fontSize: 30,
+    fontWeight: "bold"
+  },
+  textSubTitle: {
+    fontSize: 20
+  }
+})

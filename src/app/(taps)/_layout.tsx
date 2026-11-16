@@ -1,7 +1,15 @@
-import { Stack } from "expo-router";
+import { Tabs } from 'expo-router'
 
-export default function RootLayout() {
+const TabsLayout = () => {
     return (
-        <Stack />
-    );
+        <Tabs screenOptions={{ headerShown: false }}>
+            <Tabs.Screen name='index' options={{ title: "Homepage" }} />
+            <Tabs.Screen name='subscription' options={{ title: "Subscription" }} />
+            <Tabs.Screen name='insights' options={{ title: "Insights" }} />
+            <Tabs.Screen name='subscription/[id]' options={{ href: null }} />
+
+        </Tabs>
+    )
 }
+
+export default TabsLayout
