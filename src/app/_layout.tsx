@@ -1,9 +1,23 @@
-import { Stack } from "expo-router";
-
+import { Colors, Theme } from "@/constants/colors"
+import { Stack } from "expo-router"
+import { StatusBar } from "expo-status-bar"
+import { useColorScheme } from "react-native"
+import "./global.css"
 export default function RootLayout() {
+    const colorScheme = useColorScheme() as Theme
+    const theme = Colors[colorScheme] ?? Colors.light
+
     return (
-        <Stack
-            screenOptions={{ headerShown: false }}
-        />
-    );
+        <>
+            <StatusBar style="auto" />
+            <Stack screenOptions={{
+                headerStyle: { backgroundColor: theme.navBackground },
+                headerTintColor: theme.title,
+            }}>
+                <Stack.Screen name="(auth)" options={{ headerShown: false }} />
+
+                <Stack.Screen name="index" options={{ title: "Home" }} />
+            </Stack>
+        </>
+    )
 }
