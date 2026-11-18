@@ -6,24 +6,13 @@
   <component name="ChangeListManager">
     <list default="true" id="7b93fe24-b764-4cf1-91d0-e4d493f28723" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/imgs/logo_dark.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/imgs/logo_light.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(auth)/sign-in.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(auth)/sign-up.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/_layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/index.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/insights.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/settings.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/subscription/[id].tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/(taps)/subscription/index.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(auth)/login.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(auth)/login.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/(auth)/register.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/(auth)/register.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/onboarding.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/constants/theme.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/global.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-color-scheme.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-color-scheme.web.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/hooks/use-theme.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ThemedView.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ThemedView.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

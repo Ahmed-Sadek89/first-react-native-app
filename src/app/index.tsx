@@ -1,10 +1,10 @@
-import Spacer from '@/components/Spacer'
-import ThemedLogo from '@/components/ThemedLogo'
-import ThemedText from '@/components/ThemedText'
-import ThemedView from '@/components/ThemedView'
 import { Link } from 'expo-router'
 import { StyleSheet } from 'react-native'
 
+import Spacer from "../components/Spacer"
+import ThemedLogo from "../components/ThemedLogo"
+import ThemedText from "../components/ThemedText"
+import ThemedView from "../components/ThemedView"
 
 const Home = () => {
   return (
@@ -18,13 +18,18 @@ const Home = () => {
         Reading List App
       </ThemedText>
 
-      <Link href="/(auth)/login" style={styles.link}>
-        <ThemedText>Login Page</ThemedText>
+      <Link href="/login" style={styles.link}>
+        <ThemedText>Login</ThemedText>
       </Link>
 
-      <Link href="/(auth)/register" style={styles.link}>
-        <ThemedText>Register Page</ThemedText>
+      <Link href="/register" style={styles.link}>
+        <ThemedText>Register</ThemedText>
       </Link>
+
+      <Link href="/profile" style={styles.link}>
+        <ThemedText>Profile</ThemedText>
+      </Link>
+
     </ThemedView>
   )
 }
@@ -47,5 +52,5 @@ const styles = StyleSheet.create({
   link: {
     marginVertical: 10,
     borderBottomWidth: 1
-  }
+  },
 })
