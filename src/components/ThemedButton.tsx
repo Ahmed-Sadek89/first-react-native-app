@@ -1,26 +1,30 @@
-import { Colors } from '@/constants/colors'
-import { Pressable, StyleSheet } from 'react-native'
+import { Colors } from "@/constants/colors";
+import { Pressable, PressableProps, StyleProp, StyleSheet, ViewStyle } from "react-native";
 
-interface IThemedButton {
-    style?: any,
-    onPress: () => Promise<void>,
-    children: React.ReactNode
-}
-function ThemedButton({
+
+type IThemedButton = Omit<PressableProps, 'style'> & {
+    style?: StyleProp<ViewStyle>;
+};
+
+export default function ThemedButton({
     style = {},
-    onPress = async () => { },
     children,
     ...props
 }: IThemedButton) {
 
     return (
         <Pressable
-            style={({ pressed }) => [styles.btn, pressed && styles.pressed, style]}
-            {...props}
+            onPress={() => {
+                props.onPress?.({} as any)
+            }}
+            style={({ pressed }) => [
+                styles.btn,
+                pressed && styles.pressed,
+                style,
+            ]}
         >
             {children}
         </Pressable>
-
     )
 }
 const styles = StyleSheet.create({
@@ -34,5 +38,3 @@ const styles = StyleSheet.create({
         opacity: 0.5
     },
 })
-
-export default ThemedButton
