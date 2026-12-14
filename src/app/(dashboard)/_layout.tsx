@@ -54,6 +54,10 @@ const DashboardLayout = () => {
                         )
                     }}
                 />
+                <Tabs.Screen
+                    name='book/[id]'
+                    options={{ href: null }}
+                />
             </Tabs>
         </UserOnly>
     )

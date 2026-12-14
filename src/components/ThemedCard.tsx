@@ -1,7 +1,7 @@
 import { Colors, Theme } from '@/constants/colors'
 import { StyleSheet, useColorScheme, View } from 'react-native'
 
-const ThemedCard = ({ style, ...props }: { style: any }) => {
+const ThemedCard = ({ style, children, ...props }: { style: any, children: React.ReactNode }) => {
     const colorScheme = useColorScheme() as Theme
     const theme = Colors[colorScheme] ?? Colors.light
 
@@ -9,7 +9,9 @@ const ThemedCard = ({ style, ...props }: { style: any }) => {
         <View
             style={[{ backgroundColor: theme.uiBackground }, styles.card, style]}
             {...props}
-        />
+        >
+            {children}
+        </View>
     )
 }
 
